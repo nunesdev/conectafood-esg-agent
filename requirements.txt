@@ -1,0 +1,17 @@
+streamlit
+pandas
+requests
+beautifulsoup4
+wordcloud
+matplotlib
+fastapi
+uvicorn
+selenium
+webdriver-manager
+torch
+transformers
+sentencepiece
+accelerate
+groq
+python-dotenv
+plotly
